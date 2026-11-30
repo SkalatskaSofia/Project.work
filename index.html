@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <title>Портфоліо</title>
     <style>
+        {
+            box-sizing: border-box;
+        }
         body {
             margin: 20px;
             font-family: Arial, sans-serif;
@@ -22,24 +25,41 @@
             background-color: #FFCCE6;
             border: 2px solid #333;
             padding: 15px;
+            margin-bottom: 15px;
         }
         table {
             width: 100%;
             border-collapse: collapse;
+            table-layout: fixed;
         }
         td {
             border: 2px solid #333;
             padding: 12px;
             vertical-align: top;
+            word-wrap: break-word;
+        }
+        .photo-box {
+            width: 140px;
+            text-align: center;
+        }
+        .photo-box img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #333;
+        }
+        .footer {
+            background-color: #FF9ACC;
+            border: 2px solid #333;
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
-
     <div class="header">
         Портфоліо
     </div>
-
     <div class="main">
         <table>
             <tr>
@@ -51,11 +71,21 @@
                 <td colspan="3">4</td>
             </tr>
             <tr>
-                <td>Photo</td>
-                <td colspan="2">Інформація</td>
+                <td class="photo-box">
+                    <img src="photo.jpg" alt="Photo">
+                </td>
+                <td colspan="2">
+                    <ul>
+                        <li>Ім'я та прізвище: Скалацька Софія</li>
+                        <li>Клас: 11 клас</li>
+                        <li>Захоплення: креативні проєкти, вивчення мов, вебдизайн</li>
+                    </ul>
+                </td>
             </tr>
         </table>
     </div>
-
+    <div class="footer">
+        Дата оновлення: 30.11.2026
+    </div>
 </body>
 </html>
