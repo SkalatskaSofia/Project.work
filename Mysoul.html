@@ -1,149 +1,119 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Soul</title>
     <style>
         * {
             box-sizing: border-box;
         }
-        body {
+        html, body {
+            height: 100%;
             margin: 0;
-            padding: 20px;
+            padding: 10px;
             font-family: Arial, sans-serif;
-            background-color: #141418;
-            color: #f2f2f5;
-            line-height: 1.6;
+            background-color: #f4f4f4;
         }
-        .page-container {
-            max-width: 920px;
-            margin: 0 auto;
-            background-color: #1e1e24;
-            border: 2px solid #3a3a46;
-            border-radius: 12px;
-            padding: 24px;
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-        }
-        .page-title {
+        .header {
+            height: 10%;
+            background-color: #656565;
+            border: 2px solid #333;
+            padding: 15px;
             text-align: center;
-            font-size: 30px;
+            font-size: 24px;
             font-weight: bold;
-            margin-top: 0;
-            margin-bottom: 22px;
-            letter-spacing: 1px;
+            margin-bottom: 1%;
         }
-        .collection-banner {
+        .main {
+            height: 80%;
+            background-color: #B4B4B4;
+            border: 2px solid #333;
+            padding: 15px;
+            margin-bottom: 1%;
+        }
+        table {
             width: 100%;
-            border: 2px solid #4c4c5c;
-            border-radius: 10px;
-            overflow: hidden;
-            margin-bottom: 20px;
-            background-color: #282830;
+            height: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
         }
-        .collection-banner img {
-            display: block;
-            width: 100%;
-            max-height: 380px;
-            object-fit: cover;
+        td {
+            border: 2px solid #333;
+            padding: 12px;
+            vertical-align: top;
+            word-wrap: break-word;
         }
-        .intro-text {
-            background-color: #26262e;
-            border: 1px solid #444452;
-            border-radius: 10px;
-            padding: 18px;
-            margin-bottom: 22px;
+        .collection-box {
+            text-align: center;
+            vertical-align: middle;
+        }
+        .collection-box img {
+            max-width: 100%;
+            max-height: 160px;
+            border: 1px solid #333;
+        }
+        .group-box {
+            width: 35%;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .group-box img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #333;
+        }
+        .text-block {
+            line-height: 1.6;
             font-size: 16px;
         }
-        .bottom-layout {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 18px 0;
-            margin: 0 -18px;
-            width: calc(100% + 36px);
-        }
-        .inspiration-col {
-            width: 56%;
-            vertical-align: top;
-        }
-        .inspiration-box {
-            background-color: #26262e;
-            border: 1px solid #444452;
-            border-radius: 10px;
-            padding: 18px;
-            margin-bottom: 16px;
-        }
-        .inspiration-box h2 {
-            margin-top: 0;
-            margin-bottom: 10px;
-            font-size: 21px;
-        }
-        .recommendation-box {
-            background-color: #2d2438;
-            border: 1px solid #594173;
-            border-left: 5px solid #c084fc;
-            border-radius: 10px;
-            padding: 16px 18px;
-            font-size: 15px;
-        }
-        .group-photo-col {
-            width: 44%;
-            vertical-align: top;
-        }
-        .group-photo-box {
-            background-color: #26262e;
-            border: 1px solid #444452;
-            border-radius: 10px;
-            padding: 10px;
+        .footer {
+            height: 8%;
+            background-color: #656565;
+            border: 2px solid #333;
+            padding: 12px;
             text-align: center;
-        }
-        .group-photo-box img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 6px;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
-    <div class="page-container">
-        <h1 class="page-title">My Soul</h1>
 
-        <!-- 1. Фото колекції зверху -->
-        <div class="collection-banner">
-            <img src="IMG_1917.jpeg" alt="Фото моєї колекції альбомів та карток">
-        </div>
+    <div class="header">
+        My Soul
+    </div>
 
-        <!-- 2. Текст про колекціонування -->
-        <div class="intro-text">
-            <p style="margin: 0;">
-                Я захоплююся колекціонуванням музичних альбомів та колекційних карток. Для мене це не просто речі на полиці, а особлива атмосфера, деталі оформлення та емоції від улюбленої музики.
-            </p>
-        </div>
-
-        <!-- 3. Нижній блок: зліва текст натхнення + рекомендація, справа фото групи -->
-        <table class="bottom-layout">
+    <div class="main">
+        <table>
+            <!-- Верхній блок на всю ширину: фото колекції -->
             <tr>
-                <td class="inspiration-col">
-                    <div class="inspiration-box">
-                        <h2>My inspiration</h2>
-                        <p style="margin: 0;">
-                            Моє натхнення — це BABYMONSTER. Я часто слухаю їхні треки, і саме вони складають більшу частину моєї колекції.
-                        </p>
-                    </div>
-
-                    <div class="recommendation-box">
-                        <strong>Рекомендація:</strong> дуже раджу послухати їхню останню пісню <strong>DESERVE — BABYMONSTER</strong>.
-                    </div>
+                <td colspan="2" class="collection-box">
+                    <img src="IMG_1917.jpeg" alt="Photo of my collection">
                 </td>
+            </tr>
 
-                <td class="group-photo-col">
-                    <div class="group-photo-box">
-                        <img src="IMG_1919.jpeg" alt="BABYMONSTER">
-                    </div>
+            <!-- Середній рядок: текст про колекціонування -->
+            <tr>
+                <td colspan="2" class="text-block">
+                    <p>Моє головне захоплення — колекціонування офіційних музичних K-pop альбомів та колекційних фотокарток. Кожен альбом у моїй колекції має свою особливу атмосферу, унікальне оформлення та наповнення, яке приносить мені справжнє натхнення.</p>
+                </td>
+            </tr>
+
+            <!-- Нижня частина: зліва текст про натхнення, справа фото гурту -->
+            <tr>
+                <td class="text-block">
+                    <p><b>My inspiration:</b> найбільшу частину моєї колекції займає мій улюблений гурт — <b>BABYMONSTER</b>. Я дуже часто їх слухаю, стежу за їхніми релізами та обожнюю їхню енергетику.</p>
+                    <p><i>Рекомендую кожному послухати їхню пісню — <b>«Deserve» - BABYMONSTER</b>!</i></p>
+                </td>
+                <td class="group-box">
+                    <img src="IMG_1919.jpeg" alt="Photo Babymonster">
                 </td>
             </tr>
         </table>
     </div>
+
+    <div class="footer">
+        Дата оновлення: 14.12.2026
+    </div>
+
 </body>
 </html>
