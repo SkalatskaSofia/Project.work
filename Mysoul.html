@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,80 +17,91 @@
             line-height: 1.6;
         }
         .page-container {
-            max-width: 900px;
+            max-width: 920px;
             margin: 0 auto;
             background-color: #1e1e24;
             border: 2px solid #3a3a46;
-            padding: 20px;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
         }
         .page-title {
             text-align: center;
-            font-size: 28px;
+            font-size: 30px;
             font-weight: bold;
             margin-top: 0;
-            margin-bottom: 20px;
+            margin-bottom: 22px;
             letter-spacing: 1px;
         }
         .collection-banner {
             width: 100%;
-            border: 2px solid #555566;
+            border: 2px solid #4c4c5c;
+            border-radius: 10px;
+            overflow: hidden;
             margin-bottom: 20px;
-            text-align: center;
             background-color: #282830;
         }
         .collection-banner img {
             display: block;
             width: 100%;
-            max-height: 360px;
+            max-height: 380px;
             object-fit: cover;
         }
         .intro-text {
             background-color: #26262e;
             border: 1px solid #444452;
-            padding: 16px;
+            border-radius: 10px;
+            padding: 18px;
             margin-bottom: 22px;
             font-size: 16px;
         }
         .bottom-layout {
             width: 100%;
-            border-collapse: collapse;
+            border-collapse: separate;
+            border-spacing: 18px 0;
+            margin: 0 -18px;
+            width: calc(100% + 36px);
         }
         .inspiration-col {
-            width: 58%;
+            width: 56%;
             vertical-align: top;
-            padding-right: 18px;
         }
         .inspiration-box {
             background-color: #26262e;
             border: 1px solid #444452;
-            padding: 16px;
+            border-radius: 10px;
+            padding: 18px;
             margin-bottom: 16px;
         }
         .inspiration-box h2 {
             margin-top: 0;
             margin-bottom: 10px;
-            font-size: 20px;
+            font-size: 21px;
         }
         .recommendation-box {
             background-color: #2d2438;
-            border-left: 4px solid #c084fc;
-            padding: 14px 16px;
+            border: 1px solid #594173;
+            border-left: 5px solid #c084fc;
+            border-radius: 10px;
+            padding: 16px 18px;
             font-size: 15px;
         }
         .group-photo-col {
-            width: 42%;
+            width: 44%;
             vertical-align: top;
-            text-align: center;
         }
         .group-photo-box {
             background-color: #26262e;
             border: 1px solid #444452;
+            border-radius: 10px;
             padding: 10px;
+            text-align: center;
         }
         .group-photo-box img {
             display: block;
             width: 100%;
             height: auto;
+            border-radius: 6px;
         }
     </style>
 </head>
@@ -97,14 +109,19 @@
     <div class="page-container">
         <h1 class="page-title">My Soul</h1>
 
+        <!-- 1. Фото колекції зверху -->
         <div class="collection-banner">
-            <img src="collection.jpg" alt="Фото моєї колекції альбомів та карток">
+            <img src="IMG_1917.jpeg" alt="Фото моєї колекції альбомів та карток">
         </div>
+
+        <!-- 2. Текст про колекціонування -->
         <div class="intro-text">
             <p style="margin: 0;">
                 Я захоплююся колекціонуванням музичних альбомів та колекційних карток. Для мене це не просто речі на полиці, а особлива атмосфера, деталі оформлення та емоції від улюбленої музики.
             </p>
         </div>
+
+        <!-- 3. Нижній блок: зліва текст натхнення + рекомендація, справа фото групи -->
         <table class="bottom-layout">
             <tr>
                 <td class="inspiration-col">
@@ -122,7 +139,7 @@
 
                 <td class="group-photo-col">
                     <div class="group-photo-box">
-                        <img src="babymonster.jpg" alt="BABYMONSTER">
+                        <img src="IMG_1919.jpeg" alt="BABYMONSTER">
                     </div>
                 </td>
             </tr>
