@@ -2,94 +2,96 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>My Soul</title>
+    <title>My soul</title>
     <style>
         * {
             box-sizing: border-box;
         }
         body {
             margin: 0;
-            padding: 25px;
+            padding: 16px;
             font-family: Arial, sans-serif;
-            background-color: #fff0f6;
-            color: #2b192e;
+            background-color: #f4f4f4;
         }
         .page {
-            max-width: 900px;
+            max-width: 1000px;
             margin: 0 auto;
-            background-color: #ffffff;
-            padding: 25px;
-            border: 2px solid #f3b6d4;
         }
-        .collection-photo {
-            width: 100%;
-            text-align: center;
-            margin-bottom: 20px;
+        .top-bar {
+            margin-bottom: 14px;
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: #333;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.2s ease;
+        }
+        .back-btn:hover {
+            background-color: #555;
         }
         .collection-photo img {
-            width: 90%;
+            width: 100%;
             height: auto;
-            border: 2px solid #e082b4;
+            display: block;
+            border: 2px solid #333;
         }
         .about-text {
-            font-size: 17px;
+            margin: 16px 0;
             line-height: 1.6;
-            margin-bottom: 25px;
-            padding: 15px;
-            background-color: #fff7fb;
-            border: 1px solid #f5c6de;
         }
         table {
             width: 100%;
             border-collapse: collapse;
         }
         td {
-            vertical-align: top;
-            padding: 10px;
-        }
-        .inspiration-text {
-            width: 60%;
-            font-size: 17px;
-            line-height: 1.6;
-            padding-right: 20px;
+            border: 2px solid #333;
+            padding: 14px;
+            vertical-align: middle;
         }
         .group-photo {
-            width: 40%;
+            width: 35%;
             text-align: center;
         }
         .group-photo img {
-            width: 100%;
+            max-width: 100%;
             height: auto;
-            border: 2px solid #e082b4;
+            display: block;
         }
     </style>
 </head>
 <body>
-
-    <div class="page">
-        <!-- Верхній блок: велике фото колекції на всю ширину -->
-        <div class="collection-photo">
-            <img src="IMG_1917.jpeg" alt="Photo of my collection">
-        </div>
-
-        <!-- Середній блок: текст про колекціонування -->
-        <div class="about-text">
-            <p>Я займаюся колекціонуванням музичних альбомів та колекційних карток. Для мене це не просто речі, а особливі спогади, крутий візуал і велике задоволення від збирання улюблених релізів.</p>
-        </div>
-
-        <!-- Нижній блок: зліва My inspiration + текст і рекомендація, справа фото гурту -->
-        <table>
-            <tr>
-                <td class="inspiration-text">
-                    <p><b>My inspiration:</b> моя улюблена група, яку я часто слухаю і яка складає більшу частину моєї колекції — це <b>BABYMONSTER</b>.</p>
-                    <p>Рекомендую послухати їхню останню пісню — <b>Deserve - BABYMONSTER</b>.</p>
-                </td>
-                <td class="group-photo">
-                    <img src="IMG_1919.jpeg" alt="Photo Babymonster">
-                </td>
-            </tr>
-        </table>
+<div class="page">
+    <div class="top-bar">
+        <a href="./index.html" class="back-btn">← На головну</a>
     </div>
 
+    <!-- Верхній блок: велике фото колекції на всю ширину -->
+    <div class="collection-photo">
+        <img src="IMG_1917.jpeg" alt="Photo of my collection">
+    </div>
+
+    <!-- Середній блок: текст про колекціонування -->
+    <div class="about-text">
+        <p>Я займаюся колекціонуванням музичних альбомів та колекційних карток. Для мене це не просто речі, а особливі спогади, крутий візуал і велике задоволення від збирання улюблених релізів.</p>
+    </div>
+
+    <!-- Нижній блок: зліва My inspiration + текст і рекомендація, справа фото гурту -->
+    <table>
+        <tr>
+            <td class="inspiration-text">
+                <p><b>My inspiration:</b> моя улюблена група, яку я часто слухаю і яка складає більшу частину моєї колекції — це <b>BABYMONSTER</b>.</p>
+                <p>Рекомендую послухати їхню останню пісню — <b>Deserve - BABYMONSTER</b>.</p>
+            </td>
+            <td class="group-photo">
+                <img src="IMG_1919.jpeg" alt="Photo Babymonster">
+            </td>
+        </tr>
+    </table>
+</div>
 </body>
 </html>
+
