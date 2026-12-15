@@ -7,50 +7,74 @@
         * {
             box-sizing: border-box;
         }
-        body {
+        html, body {
+            min-height: 100%;
             margin: 0;
-            padding: 16px;
+            padding: 10px;
             font-family: Arial, sans-serif;
             background-color: #f4f4f4;
         }
-        .page {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        .top-bar {
-            margin-bottom: 14px;
+        .header {
+            position: relative;
+            background-color: #656565;
+            border: 2px solid #333;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 1%;
         }
         .back-btn {
-            display: inline-block;
-            padding: 8px 16px;
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            padding: 8px 14px;
             background-color: #333;
             color: #fff;
             text-decoration: none;
             border-radius: 6px;
+            font-size: 15px;
             font-weight: bold;
             transition: background-color 0.2s ease;
         }
         .back-btn:hover {
             background-color: #555;
         }
-        .collection-photo img {
-            width: 100%;
-            height: auto;
-            display: block;
+        .main {
+            background-color: #B4B4B4;
             border: 2px solid #333;
-        }
-        .about-text {
-            margin: 16px 0;
-            line-height: 1.6;
+            padding: 15px;
+            margin-bottom: 1%;
         }
         table {
             width: 100%;
             border-collapse: collapse;
+            table-layout: fixed;
         }
         td {
             border: 2px solid #333;
-            padding: 14px;
+            padding: 12px;
             vertical-align: middle;
+            word-wrap: break-word;
+        }
+        .collection-photo {
+            text-align: center;
+        }
+        .collection-photo img {
+            max-width: 100%;
+            max-height: 360px;
+            height: auto;
+            border: 1px solid #333;
+        }
+        .about-text {
+            line-height: 1.6;
+            text-align: center;
+            font-size: 16px;
+        }
+        .inspiration-text {
+            line-height: 1.6;
+            vertical-align: top;
         }
         .group-photo {
             width: 35%;
@@ -59,39 +83,54 @@
         .group-photo img {
             max-width: 100%;
             height: auto;
-            display: block;
+            border: 1px solid #333;
+        }
+        .footer {
+            background-color: #656565;
+            border: 2px solid #333;
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
-<div class="page">
-    <div class="top-bar">
+    <div class="header">
         <a href="./index.html" class="back-btn">← На головну</a>
+        My soul
     </div>
 
-    <!-- Верхній блок: велике фото колекції на всю ширину -->
-    <div class="collection-photo">
-        <img src="IMG_1917.jpeg" alt="Photo of my collection">
+    <div class="main">
+        <table>
+            <!-- Верхній рядок: велике фото колекції на всю ширину -->
+            <tr>
+                <td colspan="2" class="collection-photo">
+                    <img src="IMG_1917.jpeg" alt="Photo of my collection">
+                </td>
+            </tr>
+
+            <!-- Середній рядок: текст про колекціонування -->
+            <tr>
+                <td colspan="2" class="about-text">
+                    Я займаюся колекціонуванням музичних альбомів та колекційних карток. Для мене це не просто речі, а особливі спогади, крутий візуал і велике задоволення від збирання улюблених релізів.
+                </td>
+            </tr>
+
+            <!-- Нижній рядок: зліва My inspiration, справа фото гурту -->
+            <tr>
+                <td class="inspiration-text">
+                    <p><b>My inspiration:</b> моя улюблена група, яку я часто слухаю і яка складає більшу частину моєї колекції — це <b>BABYMONSTER</b>.</p>
+                    <p>Рекомендую послухати їхню останню пісню — <b>Deserve - BABYMONSTER</b>.</p>
+                </td>
+                <td class="group-photo">
+                    <img src="IMG_1919.jpeg" alt="Photo Babymonster">
+                </td>
+            </tr>
+        </table>
     </div>
 
-    <!-- Середній блок: текст про колекціонування -->
-    <div class="about-text">
-        <p>Я займаюся колекціонуванням музичних альбомів та колекційних карток. Для мене це не просто речі, а особливі спогади, крутий візуал і велике задоволення від збирання улюблених релізів.</p>
+    <div class="footer">
+        Дата оновлення: 08.12.2026
     </div>
-
-    <!-- Нижній блок: зліва My inspiration + текст і рекомендація, справа фото гурту -->
-    <table>
-        <tr>
-            <td class="inspiration-text">
-                <p><b>My inspiration:</b> моя улюблена група, яку я часто слухаю і яка складає більшу частину моєї колекції — це <b>BABYMONSTER</b>.</p>
-                <p>Рекомендую послухати їхню останню пісню — <b>Deserve - BABYMONSTER</b>.</p>
-            </td>
-            <td class="group-photo">
-                <img src="IMG_1919.jpeg" alt="Photo Babymonster">
-            </td>
-        </tr>
-    </table>
-</div>
 </body>
 </html>
-
